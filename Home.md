@@ -2,7 +2,7 @@
 
 The lab assignment deals with creating an android application of social login and using API services.
 1.	An android application is created
-2.	Home activity is created which displays the screen with Register button and sign in with google button.
+2.	Home activity is created which displays the screen with Register button and sign in with facebook button.
 3.	An xml file is created for the home page 
 Configurations and API's
 4.	we have used Firebase API to Register the user account in the application. For this we have created a project in Firebase and generated the Keys with SHA1 Authentication. Also we need to mention the android application package name. (Feature 1)
