@@ -4,7 +4,7 @@ The lab assignment deals with creating an android application of social login an
 1.	An android application is created
 2.	Home activity is created which displays the screen with Register button and sign in with facebook button.
 
-![lala](https://github.com/Saikumar5679/lab-3/blob/master/Documentation/lab3(1).JPG)
+![lala](https://github.com/Saikumar5679/lab-3/blob/master/Documentation/lab3(2).JPG)
 
 3.	An xml file is created for the home page 
 Configurations and API's
