@@ -18,6 +18,9 @@ Configurations and API's
 ![lEle](https://github.com/Saikumar5679/lab-3/blob/master/Documentation/lab3(1).JPG)
 
 9.	User can also login to application using facebook Authentication (Feature 2)
+
+![lala](https://github.com/Saikumar5679/lab-3/blob/master/Documentation/WhatsApp%20Image%202018-02-28%20at%2011.00.27%20PM.jpeg)
+
 10.	For Twitter Authentication, we took the dependencies and API's from Firebase. We need to create an application in Twitter to get OAUTH Consumer Key, Shared Secret Key, Access Token & Access Secret. This Credentials are required to authenticate android application with Twitter login.
 11.	The above mentioned Keys are required to connect to API and need to include in our Application.
 In Android Application
