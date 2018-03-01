@@ -13,6 +13,8 @@ Configurations and API's
 6.	We need to include the Firebase dependencies into the android application
 7.	When the user is Registered with his Email and password, a verification email will be sent to his email id. 
 8.	Once the user is verified, he can login to the application with the registered EmailID & Password
+![lEle](https://github.com/Saikumar5679/lab-3/blob/master/Documentation/lab3(1).JPG)
+
 9.	User can also login to application using facebook Authentication (Feature 2)
 10.	For Twitter Authentication, we took the dependencies and API's from Firebase. We need to create an application in Twitter to get OAUTH Consumer Key, Shared Secret Key, Access Token & Access Secret. This Credentials are required to authenticate android application with Twitter login.
 11.	The above mentioned Keys are required to connect to API and need to include in our Application.
